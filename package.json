@@ -1,0 +1,10 @@
+{
+  "name": "mini-hackathon",
+  "private": true,
+  "scripts": {
+    "form": "node bot.js form",
+    "ocr": "node bot.js ocr",
+    "test": "node --test test.js"
+  },
+  "dependencies": { "playwright-core": "1.62.1" }
+}
